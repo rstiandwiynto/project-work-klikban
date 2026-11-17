@@ -89,9 +89,8 @@
 
         <!-- Password -->
         <div>
-          <div class="flex items-center justify-between mb-2">
-            <label for="password" class="text-label-sm uppercase tracking-wide text-textmain font-bold">Password</label>
-            <a href="#" class="text-label-sm font-semibold text-primary hover:text-blue-600 transition-colors">Lupa Password?</a>
+          <div class="mb-2">
+            <label for="password" class="block text-label-sm uppercase tracking-wide text-textmain font-bold">Password</label>
           </div>
           <div class="relative">
             <span class="absolute inset-y-0 left-3.5 flex items-center text-textsub pointer-events-none">

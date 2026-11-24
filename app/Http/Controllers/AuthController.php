@@ -366,9 +366,17 @@ class AuthController extends Controller
 
     public function logout(Request $request)
     {
+        // Hapus remember_token dari database agar token lama tidak bisa dipakai lagi
+        if (Auth::check() && Auth::user()->remember_token) {
+            Auth::user()->forceFill(['remember_token' => null])->save();
+        }
+
         Auth::logout();
         $request->session()->invalidate();
         $request->session()->regenerateToken();
+
+        // Simpan penanda bahwa logout ini disengaja, agar auto-login mobile tidak aktif
+        session()->put('intentional_logout', true);
 
         return redirect()->route('home');
     }

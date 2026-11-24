@@ -16,7 +16,8 @@ class TaskController extends Controller
     public function board(Request $request)
     {
         // Auto-login untuk aplikasi mobile Android jika ada token atau handshake IP
-        if (!auth()->check()) {
+        // Skip jika user baru saja logout secara sengaja
+        if (!auth()->check() && !session('intentional_logout')) {
             $userToLogin = null;
 
             // 1. Cek query parameter token (?token=... atau ?mt=...)

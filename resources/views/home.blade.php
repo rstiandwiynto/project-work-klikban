@@ -113,7 +113,7 @@
           <div class="w-8 h-8 rounded-full bg-secondary text-white text-[11px] font-bold flex items-center justify-center ring-2 ring-bg">DA</div>
           <div class="w-8 h-8 rounded-full bg-textsub text-white text-[11px] font-bold flex items-center justify-center ring-2 ring-bg">+</div>
         </div>
-        <p class="text-label-sm text-textsub font-medium">Digunakan oleh 500+ tim di Indonesia</p>
+        <p class="text-label-sm text-textsub font-medium">Digunakan oleh banyak tim di Indonesia</p>
       </div>
     </div>
     <!-- Mockup card -->

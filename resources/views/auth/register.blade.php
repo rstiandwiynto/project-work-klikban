@@ -39,7 +39,7 @@
             </div>
             
             <h1 class="text-[22px] font-bold text-textmain tracking-tight">Daftar Akun Baru</h1>
-            <p class="text-[12px] text-textsub">Buat workspace Anda dan kelola tugas cepat</p>
+            <p class="text-[12px] text-textsub">Buat workspace Anda dan kelola tugas dengan cepat</p>
         </div>
 
         @if($errors->any())
